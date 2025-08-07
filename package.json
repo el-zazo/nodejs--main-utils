@@ -1,0 +1,15 @@
+{
+  "name": "@el-zazo/main-utils",
+  "version": "0.0.1",
+  "description": "A collection of JavaScript utility functions for common tasks",
+  "main": "index.js",
+  "author": "el-zazo",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/el-zazo/nodejs--main-utils.git"
+  },
+  "publishConfig": {
+    "@el-zazo:registry": "https://npm.pkg.github.com"
+  }
+}

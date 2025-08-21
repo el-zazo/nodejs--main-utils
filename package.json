@@ -7,7 +7,7 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/el-zazo/nodejs--main-utils.git"
+    "url": "https://github.com/el-zazo/npm-package--main-utils.git"
   },
   "publishConfig": {
     "@el-zazo:registry": "https://npm.pkg.github.com"
